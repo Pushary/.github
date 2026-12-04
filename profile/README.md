@@ -2,13 +2,21 @@
 
 Pushary sends your AI agents' approvals and questions to your phone, Mac or dashboard, and the answer goes back to the session.
 
-## Use Pushary with your AI agents
+## Answer ChatGPT or Claude from your phone
+
+Add [Pushary to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abc2ebca100819198c8619e9a697ee3) or [connect Pushary to Claude](https://claude.ai/directory/pushary). Sign in with the Pushary account you paired with your phone. In a new chat, try this:
+
+> Ask me on my phone whether I want the short version. Wait for my answer, then tell me what I chose.
+
+Answer the notification and check that your choice comes back in the same chat. If you miss a question, Pushary can call while it’s still open when calls are enabled and your calling rules allow it. For pairing and tool permissions, see the [ChatGPT setup guide](https://pushary.com/docs/agents/guides/chatgpt?utm_source=github&utm_medium=org-profile&utm_campaign=agent&utm_content=chatgpt-setup) or the [Claude setup guide](https://pushary.com/docs/agents/guides/claude-desktop?utm_source=github&utm_medium=org-profile&utm_campaign=agent&utm_content=claude-setup).
+
+## Connect a coding agent
 
 ```bash
 npx -y pushary@latest setup
 ```
 
-One command connects Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Hermes and more. Start with the [skill and agent integrations](https://github.com/Pushary/pushary-skill), or the [Cursor plugin](https://github.com/Pushary/cursor-plugin), [VS Code plugin](https://github.com/Pushary/vscode-plugin), [Claude Chat and Code plugin](https://github.com/Pushary/claude-plugin) or [Claude Cowork plugin](https://github.com/Pushary/cowork-plugin). Hermes users can install the [Pushary plugin](https://github.com/Pushary/hermes-plugin-pushary). Choose one Pushary installation per app. The plugin source is MIT-licensed; phone delivery needs a [hosted Pushary plan](#plans).
+One command connects Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Hermes and more. Start with the [skill and agent integrations](https://github.com/Pushary/pushary-skill), or the [Cursor plugin](https://github.com/Pushary/cursor-plugin), [VS Code plugin](https://github.com/Pushary/vscode-plugin), [Claude plugin source](https://github.com/Pushary/claude-plugin) or [Claude Cowork plugin](https://github.com/Pushary/cowork-plugin). Hermes users can install the [Pushary plugin](https://github.com/Pushary/hermes-plugin-pushary). Choose one Pushary installation per app. The plugin source is MIT-licensed; phone delivery needs a [hosted Pushary plan](#plans).
 
 ## Plans
 
