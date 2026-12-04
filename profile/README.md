@@ -6,7 +6,7 @@ Pushary sends your AI agents' approvals and questions to your phone, Mac or dash
 
 ## Use Pushary with your AI agents
 
-To answer on your own phone, run this on the computer where your agent runs.
+For your own coding agent, [start an Agent trial](https://pushary.com/sign-up?from=agent&plan=agent&utm_source=github&utm_medium=org-profile&utm_campaign=agent&utm_content=personal-setup) or use your existing Pushary account. Run this on the computer where your agent runs.
 
 ```bash
 npx -y pushary@latest setup
