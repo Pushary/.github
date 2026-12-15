@@ -2,7 +2,7 @@
 
 Your agent stops at a step it should not take alone. You get the ping, answer from your lock screen where supported or in the app, and the same session gets your answer. Miss the ping? On supported requests, Pushary can call you and take your answer out loud.
 
-Pushary is for people who run more than one agent and want every question in one place, and for Claude Code and Codex users who want a call when they miss the push. It works on your phone, your Mac or the dashboard. [pushary.com](https://pushary.com)
+Pushary is for people who run more than one agent and want every question in one place, and for Claude Code and Codex users who want a call when they miss the push. It works on your phone, your Mac or the dashboard. [pushary.com](https://pushary.com/?utm_source=github&utm_medium=org-profile&utm_campaign=agent&utm_content=intro)
 
 ## Connect a coding agent
 
@@ -18,7 +18,7 @@ One command connects Claude Code, Codex, Cursor, Gemini CLI, [OpenCode](https://
 
 ### Missed the push? Pushary calls you
 
-On Agent, Agent Pro and Team, Pushary can call you when a request goes unanswered, by default about a minute after the push, and read the request. You approve it, say no or tell the agent what to do. Your answer goes back to the waiting agent. Calls cover Claude Code, Codex, Gemini CLI, Hermes and the other agents listed on the calls page, not yet Cursor, VS Code, OpenCode or OpenClaw. Calls need a confirmed phone number and work in English, German, French and Dutch. If you miss the call too, nothing is approved unless your rule says so. [How phone calls work](https://pushary.com/docs/agents/phone-calls?utm_source=github&utm_medium=org-profile&utm_campaign=calls&utm_content=plans).
+On Agent, Agent Pro and Team, Pushary can call you when a request goes unanswered, by default about a minute after the push for Claude Code and about 30 seconds for Codex, and read the request. You approve it, say no or tell the agent what to do. Your answer goes back to the waiting agent. Calls cover Claude Code, Codex, Gemini CLI, Hermes and the other agents listed on the calls page, not yet Cursor, VS Code, OpenCode or OpenClaw. Calls need a confirmed phone number and work in English, German, French and Dutch. If you miss the call too, nothing is approved unless your rule says so. [How phone calls work](https://pushary.com/docs/agents/phone-calls?utm_source=github&utm_medium=org-profile&utm_campaign=calls&utm_content=plans).
 
 ### Answer ChatGPT or Claude from your phone
 
@@ -34,7 +34,7 @@ Route a decision to a teammate and see who answered. Each person's agents ask th
 
 ## Pushary for Partners: approvals inside your own product
 
-Embed branded approvals for your customers: every request carries your product's name. [pushary.com/partners](https://pushary.com/partners)
+Embed branded approvals for your customers: every request carries your product's name. [pushary.com/partners](https://pushary.com/partners?utm_source=github&utm_medium=org-profile&utm_campaign=partner&utm_content=partners-intro)
 
 Your agent asks right before a risky step, your customer taps Approve or Deny on their phone, and your code gets the answer. The framework adapters are MIT licensed. Real phone delivery uses the hosted Pushary Partner service. Your customer installs the app; they do not need a Pushary account or paid plan.
 
